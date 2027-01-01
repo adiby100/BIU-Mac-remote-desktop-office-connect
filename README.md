@@ -25,8 +25,9 @@ If that page says "Request Rejected", open it in a private window or another bro
 
 ## Install
 
-1. [Download the app](https://github.com/adiby100/BIU-Mac-remote-desktop-office-connect/raw/main/BIU-Mac-Remote-Desktop-Office-Connect.zip) and open it.
-2. Drag **BIU Mac Remote Desktop Office Connect** into Applications and open it.
+1. [Download the app](https://github.com/adiby100/BIU-Mac-remote-desktop-office-connect/raw/main/BIU-Mac-Remote-Desktop-Office-Connect.dmg) and open it.
+2. In the window that appears, drag the app onto the **Applications** folder.
+   Then open it from Applications, not from that window.
 3. The app isn't signed through Apple, so macOS blocks it the first time. If you trust where you got it,
    go to **System Settings > Privacy & Security** and click **Open Anyway**.
 
@@ -44,4 +45,5 @@ Your password goes only to the BIU server, through macOS's own `ssh`. It is save
 
 ## Build it yourself
 
-With Apple's command line tools installed, run `bash build.sh`. Run the tests with `bash test.sh`.
+With Apple's command line tools installed, run `bash build.sh`, then `bash make-dmg.sh`
+to create the disk image. Run the tests with `bash test.sh`.
