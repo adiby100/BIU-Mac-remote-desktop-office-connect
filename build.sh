@@ -1,10 +1,10 @@
 #!/bin/bash
-# Builds "BIU Remote Desktop Office Connect for Mac.app" for Apple silicon and Intel Macs.
+# Builds "BIU Mac Remote Desktop Office Connect.app" for Apple silicon and Intel Macs.
 # Usage: ./build.sh [output folder]   (default: next to this script)
 set -euo pipefail
 OUT="$(cd "${1:-$(dirname "$0")}" && pwd)"
 cd "$(dirname "$0")"
-APP="BIU Remote Desktop Office Connect for Mac.app"
+APP="BIU Mac Remote Desktop Office Connect.app"
 WORK="$(mktemp -d)"; trap 'rm -rf "$WORK"' EXIT
 mkdir -p "$WORK/$APP/Contents/MacOS" "$WORK/$APP/Contents/Resources" "$WORK/AppIcon.iconset"
 swiftc -O -target arm64-apple-macosx14.0 Sources/*.swift -o "$WORK/arm64" & ARM=$!
@@ -18,13 +18,13 @@ cat > "$WORK/$APP/Contents/Info.plist" <<'PLIST'
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
 <key>CFBundleIdentifier</key><string>local.office-connect</string>
-<key>CFBundleName</key><string>BIU Remote Desktop Office Connect for Mac</string>
-<key>CFBundleDisplayName</key><string>BIU Remote Desktop Office Connect for Mac</string>
+<key>CFBundleName</key><string>BIU Mac Remote Desktop Office Connect</string>
+<key>CFBundleDisplayName</key><string>BIU Mac Remote Desktop Office Connect</string>
 <key>CFBundleExecutable</key><string>OfficeConnect</string>
 <key>CFBundleIconFile</key><string>AppIcon</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>1.1</string>
-<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>1.2</string>
+<key>CFBundleVersion</key><string>3</string>
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>NSHighResolutionCapable</key><true/>
 </dict></plist>

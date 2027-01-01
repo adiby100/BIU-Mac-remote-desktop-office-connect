@@ -1,4 +1,4 @@
-# BIU Remote Desktop Office Connect for Mac
+# BIU Mac Remote Desktop Office Connect
 
 A small Mac app that connects you to your Bar-Ilan University office computer without using Terminal.
 It opens the secure SSH tunnel, asks for your password and Authenticator code, then opens the computer in Windows App.
@@ -25,8 +25,8 @@ If that page says "Request Rejected", open it in a private window or another bro
 
 ## Install
 
-1. [Download the app](https://github.com/adiby100/biu-remote-desktop-office-connect-for-mac/raw/main/BIU-Remote-Desktop-Office-Connect-for-Mac.zip) and open it.
-2. Drag **BIU Remote Desktop Office Connect for Mac** into Applications and open it.
+1. [Download the app](https://github.com/adiby100/BIU-Mac-remote-desktop-office-connect/raw/main/BIU-Mac-Remote-Desktop-Office-Connect.zip) and open it.
+2. Drag **BIU Mac Remote Desktop Office Connect** into Applications and open it.
 3. The app isn't signed through Apple, so macOS blocks it the first time. If you trust where you got it,
    go to **System Settings > Privacy & Security** and click **Open Anyway**.
 
