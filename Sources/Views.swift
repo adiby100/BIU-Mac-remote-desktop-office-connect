@@ -53,6 +53,8 @@ struct ContentView: View {
                 TextField("Office computer IP", text: $computer)
             }
             .textFieldStyle(.roundedBorder)
+            Text("Unofficial app. Not made or supported by Bar-Ilan University.")
+                .font(.caption).foregroundStyle(.secondary)
             if Connection.windowsApp == nil {
                 Link("Windows App is missing. Get it from the App Store",
                      destination: URL(string: "macappstore://apps.apple.com/app/id1295203466")!)
@@ -146,7 +148,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 struct OfficeConnectApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var delegate
     var body: some Scene {
-        Window("Office Connect", id: "main") { ContentView(connection: delegate.connection) }
+        Window("BIU Remote Desktop Office Connect for Mac", id: "main") { ContentView(connection: delegate.connection) }
             .windowResizability(.contentSize)
     }
 }
