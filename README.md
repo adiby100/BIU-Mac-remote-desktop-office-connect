@@ -9,9 +9,19 @@ This is an unofficial tool. It is not made or supported by Bar-Ilan University.
 
 - macOS 14 or later
 - [Windows App](https://apps.apple.com/app/id1295203466) from the App Store
-- Microsoft Authenticator, registered as described in the [BIU guide](https://oren.biu.ac.il/he/network/remote/faculty/)
-- Your office computer's IP address. The computer must be on, with Remote Desktop enabled
+- Microsoft Authenticator on your phone, registered with BIU (see below)
+- Your office computer's IP address. On that computer, open whatsmyip.com to find it.
+  The computer must be on, with Remote Desktop enabled
 - A connection from inside Israel
+
+## Register Microsoft Authenticator (once)
+
+1. Go to [mfar.esc.biu.ac.il](https://mfar.esc.biu.ac.il), enter your BIU username without `@biu.ac.il`, and click **Submit request**.
+2. BIU emails a QR code to the private address it has on file for you.
+3. In Authenticator, choose **Add account > Work or school account > Scan a QR code**, and scan it.
+
+These steps come from the [BIU guide (Hebrew)](https://oren.biu.ac.il/he/network/remote/faculty/).
+If that page says "Request Rejected", open it in a private window or another browser.
 
 ## Install
 
