@@ -148,7 +148,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 struct OfficeConnectApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var delegate
     var body: some Scene {
-        Window("BIU Remote Desktop Office Connect for Mac", id: "main") { ContentView(connection: delegate.connection) }
+        Window("BIU Mac Remote Desktop Office Connect", id: "main") { ContentView(connection: delegate.connection) }
             .windowResizability(.contentSize)
     }
 }
